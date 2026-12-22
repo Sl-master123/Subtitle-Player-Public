@@ -1,1 +1,11 @@
-
+{
+  "min_version_code": 1,
+  "latest_version_code": 1,
+  "access_enabled": true,
+  "block_title": "Update Required",
+  "block_message": "Please update Subtitle Player on Google Play to continue.",
+  "update_message": "A newer version of Subtitle Player is available on Google Play.",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.vikumdev.subtitleplayer",
+  "ads_enabled": false,
+  "ad_banner_unit_id": ""
+}
