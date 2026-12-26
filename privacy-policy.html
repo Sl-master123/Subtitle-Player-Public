@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,11 +15,7 @@
             --muted: #94a3b8;
             --accent: #38bdf8;
         }
-
-        * {
-            box-sizing: border-box;
-        }
-
+        * { box-sizing: border-box; }
         body {
             margin: 0;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
@@ -30,12 +25,10 @@
             line-height: 1.65;
             padding: 24px 16px 48px;
         }
-
         .container {
             max-width: 760px;
             margin: 0 auto;
         }
-
         header {
             background: var(--card);
             border: 1px solid var(--border);
@@ -44,19 +37,16 @@
             margin-bottom: 18px;
             backdrop-filter: blur(12px);
         }
-
         h1 {
             margin: 0 0 6px;
             font-size: 1.75rem;
             color: #ffffff;
         }
-
         .meta {
             color: var(--muted);
             font-size: 0.92rem;
             margin: 0;
         }
-
         section {
             background: var(--card);
             border: 1px solid var(--border);
@@ -64,28 +54,20 @@
             padding: 20px 24px;
             margin-bottom: 14px;
         }
-
         h2 {
             margin: 0 0 10px;
             font-size: 1.15rem;
             color: var(--accent);
         }
-
-        p,
-        li {
+        p, li {
             color: #e2e8f0;
             font-size: 0.95rem;
         }
-
         ul {
             margin: 8px 0 0;
             padding-left: 20px;
         }
-
-        li {
-            margin-bottom: 6px;
-        }
-
+        li { margin-bottom: 6px; }
         .badge {
             display: inline-block;
             background: rgba(56, 189, 248, 0.16);
@@ -97,18 +79,13 @@
             font-weight: 600;
             margin-bottom: 10px;
         }
-
-        a {
-            color: var(--accent);
-        }
-
+        a { color: var(--accent); }
         footer {
             text-align: center;
             color: var(--muted);
             font-size: 0.85rem;
             margin-top: 24px;
         }
-
         code {
             background: rgba(255, 255, 255, 0.08);
             padding: 1px 6px;
@@ -117,7 +94,6 @@
         }
     </style>
 </head>
-
 <body>
     <main class="container">
         <header>
@@ -126,7 +102,7 @@
             <p class="meta">
                 Developer: <strong>Vikum Dev</strong> &bull;
                 Package ID: <code>com.vikumdev.subtitleplayer</code> &bull;
-                Effective Date: December 24, 2026
+                Effective Date: December 25, 2026
             </p>
         </header>
 
@@ -135,48 +111,27 @@
             <p>
                 Subtitle Player is developed by <strong>Vikum Dev</strong> to provide fast local video and audio
                 playback with easy subtitle management and background audio mode. Your privacy matters to us.
-                In the current release (v1.0.0), Subtitle Player does <strong>not</strong> collect, store on
-                external servers, sell, or share any personal information.
+                In the current release (v1.0.0), Subtitle Player does <strong>not</strong> require an account and
+                the developer does <strong>not</strong> collect, store on developer servers, sell, or share any personal
+                information. See Sections 2 and 3 for details on the automatic HTTPS update check.
             </p>
         </section>
 
         <section>
             <h2>2. Information We Collect, Use &amp; Share</h2>
             <ul>
-                <li><strong>Personal data collected:</strong> None. No accounts, sign-in, contacts, location, camera,
-                    microphone, or analytics tracking are used.</li>
-                <li><strong>Data stored locally on your device:</strong> Playback resume positions, favorite videos,
-                    attached subtitle file references, subtitle timing offsets, subtitle appearance settings, and app
-                    theme preferences are stored strictly inside your device's private app storage.</li>
-                <li><strong>Data shared with third parties:</strong> The developer does not sell or share personal data.
-                    When the app checks for updates over HTTPS, the hosting provider (GitHub Pages / GitHub, Inc.) may
-                    process standard connection logs such as IP address, user agent, and timestamp.</li>
+                <li><strong>Personal data collected:</strong> None. No accounts, sign-in, contacts, location, camera, microphone, or analytics tracking are used.</li>
+                <li><strong>Data stored locally on your device:</strong> Playback resume positions, favorite videos, attached subtitle file references, subtitle timing offsets, subtitle appearance settings, and app theme preferences are stored strictly inside your device's private app storage.</li>
+                <li><strong>Data shared with third parties:</strong> The developer does not sell or share personal data. When the app checks for updates over HTTPS, the hosting provider (GitHub Pages / GitHub, Inc.) may process standard connection logs such as IP address, user agent, and timestamp.</li>
             </ul>
         </section>
 
         <section>
             <h2>3. Device Permissions Used</h2>
             <ul>
-                <li><strong>Media &amp; Storage Access</strong> (<code>READ_MEDIA_VIDEO</code>,
-                    <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code> on Android 14+, and
-                    <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below): Used solely to display and play your
-                    local videos, audio files, and embedded subtitles. External subtitle files (<code>.srt</code>,
-                    <code>.vtt</code>, <code>.ass</code>, <code>.ssa</code>) — including subtitle files extracted
-                    locally from <code>.zip</code> or <code>.gz</code> archives — are accessed when matched locally or
-                    selected by you through the system file picker. Extracted subtitles are stored only inside the app's
-                    private storage and files never leave your device.
-                </li>
-                <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>,
-                    <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>,
-                    <code>WAKE_LOCK</code>): Used solely to keep audio playing smoothly and display playback controls
-                    when the app is minimized or the screen is turned off.
-                </li>
-                <li><strong>Internet Access</strong> (<code>INTERNET</code>, plus <code>ACCESS_NETWORK_STATE</code>
-                    merged by AndroidX Media3): Used automatically on launch and when you tap Check Updates to fetch a
-                    small HTTPS JSON file hosted on GitHub Pages (GitHub, Inc.) containing version and update-notice
-                    metadata. No personal data, media information, or advertising identifiers are transmitted by the
-                    app; GitHub Pages may record standard web server request logs (IP address, user agent, timestamp).
-                </li>
+                <li><strong>Media &amp; Storage Access</strong> (<code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code> on Android 14+, and <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below): Used solely to display and play your local videos, audio files, and embedded subtitles. External subtitle files (<code>.srt</code>, <code>.vtt</code>, <code>.ass</code>, <code>.ssa</code>) — including subtitle files extracted locally from <code>.zip</code> or <code>.gz</code> archives — are accessed when matched locally or selected by you through the system file picker. Extracted subtitles are stored only inside the app's private storage and files never leave your device.</li>
+                <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code>): Used solely to keep audio playing smoothly and display playback controls when the app is minimized or the screen is turned off.</li>
+                <li><strong>Internet Access</strong> (<code>INTERNET</code>, plus <code>ACCESS_NETWORK_STATE</code> merged by AndroidX Media3): Used automatically on launch and when you tap Check Updates to fetch a small HTTPS JSON file hosted on GitHub Pages (GitHub, Inc.) containing version and update-notice metadata. No personal data, media information, or advertising identifiers are transmitted by the app; GitHub Pages may record standard web server request logs (IP address, user agent, timestamp).</li>
             </ul>
         </section>
 
@@ -188,9 +143,7 @@
             </p>
             <ul>
                 <li><strong>AndroidX Media3</strong> (ExoPlayer, UI, Session, Common) for local media playback.</li>
-                <li><strong>AndroidX Core, AppCompat, Lifecycle, RecyclerView, ConstraintLayout, Activity, Material
-                        Components, Kotlin Coroutines, and Google Guava</strong> for the user interface and asynchronous
-                    processing.</li>
+                <li><strong>AndroidX Core, AppCompat, Lifecycle, RecyclerView, ConstraintLayout, Activity, Material Components, Kotlin Coroutines, and Google Guava</strong> for the user interface and asynchronous processing.</li>
             </ul>
             <p>
                 Full third-party license notices are available inside the app under More &rarr; Open-Source Licenses.
@@ -201,27 +154,21 @@
         <section>
             <h2>5. Upcoming Future Features (Inactive in v1.0.0)</h2>
             <p>
-                The following features are <strong>disabled and inactive</strong> in v1.0.0 and may be introduced in a
-                future update:
+                The following features are <strong>disabled and inactive</strong> in v1.0.0 and may be introduced in a future update:
             </p>
             <ul>
-                <li><strong>Optional In-App Billing (Pro Theme Studio):</strong> No billing SDK is included in v1.0.0,
-                    and no purchases or subscriptions are offered. If enabled in a future update, transactions will be
-                    processed securely by Google Play under Google's Privacy Policy.</li>
-                <li><strong>Optional Advertising:</strong> No ad SDK is included and no ads are shown in v1.0.0. If ads
-                    are added in a future release, this Privacy Policy and the Google Play Data Safety section will be
-                    updated before that release goes live.</li>
+                <li><strong>Optional In-App Billing (Pro Theme Studio):</strong> No billing SDK is included in v1.0.0, and no purchases or subscriptions are offered. If enabled in a future update, transactions will be processed securely by Google Play under Google's Privacy Policy.</li>
+                <li><strong>Optional Advertising:</strong> No ad SDK is included and no ads are shown in v1.0.0. If ads are added in a future release, this Privacy Policy and the Google Play Data Safety section will be updated before that release goes live.</li>
             </ul>
         </section>
 
         <section>
             <h2>6. Data Security, Backups &amp; Deletion</h2>
             <p>
-                All user playback history and subtitle preferences stay on your device
-                (<code>android:allowBackup="false"</code>,
-                so app preferences and history are excluded from Android cloud backup). To delete all locally stored
-                data, uninstall the app or go to Android Settings &rarr; Apps &rarr; Subtitle Player &rarr; Storage
-                &rarr;
+                All user playback history and subtitle preferences stay on your device (<code>android:allowBackup="false"</code>,
+                so app preferences and history are excluded from Android cloud backup). You can clear your playback
+                history anytime inside the app under More &rarr; Clear Playback History. To delete all locally stored
+                data, uninstall the app or go to Android Settings &rarr; Apps &rarr; Subtitle Player &rarr; Storage &rarr;
                 Clear storage. Any remote update check enforces HTTPS-only encrypted connections (cleartext HTTP
                 traffic is blocked).
             </p>
@@ -258,5 +205,4 @@
         </footer>
     </main>
 </body>
-
 </html>
